@@ -786,7 +786,7 @@ const InventoryContainer = Vue.createApp({
         },
         showItemNotification(itemData) {
             this.notificationText = itemData.item.label;
-            this.notificationImage = "images/" + itemData.item.image;
+            this.notificationImage = "./" + itemData.item.image;
             this.notificationType = itemData.type === "add" ? "Received" : itemData.type === "use" ? "Used" : "Removed";
             this.notificationAmount = itemData.amount || 1;
             this.showNotification = true;
